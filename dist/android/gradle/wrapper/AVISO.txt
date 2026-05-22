@@ -1,0 +1,2 @@
+gradle-wrapper.jar NAO incluido (binario proprietario Gradle).
+GitHub Actions baixa automaticamente. Android Studio tambem baixa sozinho.
